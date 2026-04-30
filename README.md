@@ -5,7 +5,7 @@ Sou Eva Souza, estudante de Engenharia de Software e criadora do Eva Souza Web S
 💻 Estou em transição para a área de tecnologia, construindo projetos reais e desenvolvendo minhas habilidades em desenvolvimento web.
 
 ✨ Minha missão é simples:
-criar páginas que tiram você do invisível e fortalecem sua presença online.
+tirar você do invisível e construir sua presença digital, para negócios, momentos pessoais ou apenas para se conectar com o mundo.
 
 ---
 
